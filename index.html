@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rith Game Shop - Account Roblox</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Battambang:wght@400;700&family=Koulen&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- របារព័ត៌មានខាងលើ -->
+  <header class="top-banner">
+    <div class="banner-inner">
+      <div class="banner-left">
+        <span class="nav-game-logo">🎮 RITH</span>
+        <span class="banner-text">Roblox Account ស្អាតៗ មានសុវត្ថិភាព ១០០%</span>
+      </div>
+      <div class="banner-right">
+        <span class="badge-no-pass">មិនត្រូវការ Password</span>
+        <button id="openAdminBtn" class="admin-btn" type="button">Admin</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ផ្នែកកណ្តាល -->
+  <main class="container">
+    <div class="section-header">
+      <h1 class="main-title">🎲 Account Roblox</h1>
+      <p class="subtitle">
+        អាខោនសរុបមាន <span id="accountCount" class="count-badge">2</span> • ចុចលើអាខោនដើម្បីទិញ ឬមើលរូបភាពលម្អិត
+      </p>
+    </div>
+
+    <!-- បញ្ជីកាតគណនី -->
+    <div id="accountGrid" class="account-grid"></div>
+
+    <!-- ផ្នែក Facebook & Telegram -->
+    <section class="social-connect-section" aria-label="Facebook and Telegram">
+      <h2 class="connect-heading">📲 ទំនាក់ទំនងទិញ និងតាមដាន</h2>
+      <div class="connect-grid">
+        <a
+          id="tgConnectCard"
+          href="https://t.me/roeunputhyrith"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="connect-card tg-card"
+        >
+          <span class="connect-icon">✈️</span>
+          <div class="connect-info">
+            <strong>Telegram Chat</strong>
+            <small>ទាក់ទងទិញ និងផ្ញើវិក្កយបត្រ KHQR</small>
+          </div>
+          <span class="connect-arrow">↗</span>
+        </a>
+
+        <a
+          id="fbConnectCard"
+          href="https://www.facebook.com/share/1F9WfdST5N/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="connect-card fb-card"
+        >
+          <span class="connect-icon">📘</span>
+          <div class="connect-info">
+            <strong>Facebook Page / Post</strong>
+            <small>មើលការផុស និងវីដេអូថ្មីៗ</small>
+          </div>
+          <span class="connect-arrow">↗</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ផ្នែកខាងក្រោម -->
+  <footer class="footer">
+    <div class="store-logo">
+      <div class="logo-circle">
+        <span class="logo-game-icon">🎮</span>
+        <span class="logo-brand-name">RITH</span>
+      </div>
+      <span class="logo-label">RITH GAME</span>
+    </div>
+    <p class="copyright">© Rith Game Shop</p>
+    <div class="social-links">
+      <a href="https://t.me/roeunputhyrith" target="_blank" rel="noopener noreferrer">Telegram</a>
+      <span>•</span>
+      <a href="https://www.facebook.com/share/1F9WfdST5N/" target="_blank" rel="noopener noreferrer">Facebook</a>
+    </div>
+  </footer>
+
+  <!-- ប៊ូតុង Telegram អណ្តែត -->
+  <a href="https://t.me/roeunputhyrith" target="_blank" rel="noopener noreferrer" class="floating-tg" title="ទិញតាម Telegram">
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor">
+      <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+    </svg>
+  </a>
+
+  <!-- Modal សម្រាប់ភ្ញៀវមើលព័ត៌មានលម្អិត និងចុចទិញ -->
+  <div id="detailModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <button class="close-modal" id="closeDetailBtn" type="button">&times;</button>
+      <div class="gallery-wrapper">
+        <img id="modalMainImg" src="" alt="Account Preview" />
+        <div id="modalThumbs" class="thumbs-row"></div>
+      </div>
+      <div class="modal-body">
+        <div class="modal-title-row">
+          <h2 id="modalTitle">Account Roblox #1</h2>
+          <span id="modalPrice" class="price-tag">$5</span>
+        </div>
+        <p id="modalDesc" class="modal-desc"></p>
+        <div class="modal-actions">
+          <a id="buyTelegramBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn-primary">
+            ទិញតាម Telegram
+          </a>
+          <button id="showKhqrBtn" class="btn-secondary" type="button">ស្កេន KHQR</button>
+        </div>
+        <div id="khqrBox" class="khqr-box hidden">
+          <p>ស្កេន KHQR ដើម្បីទូទាត់ រួចផ្ញើវិក្កយបត្រទៅ Telegram៖</p>
+          <div class="qr-placeholder">KHQR CODE</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal គ្រប់គ្រងសម្រាប់តែ Admin -->
+  <div id="adminModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card admin-card">
+      <button class="close-modal" id="closeAdminBtn" type="button">&times;</button>
+      <h2>🔐 Admin (គ្រប់គ្រងម្នាក់ឯង)</h2>
+
+      <div id="adminLockBox" class="admin-lock-box">
+        <p class="admin-hint">បញ្ចូល PIN ដើម្បីចូលគ្រប់គ្រង (Default: <code>1234</code>)</p>
+        <input type="password" id="adminPinInput" placeholder="បញ្ចូល PIN Admin..." autocomplete="off" />
+        <button id="unlockAdminBtn" class="btn-primary" type="button">ដោះសោផ្ទាំងគ្រប់គ្រង</button>
+        <p id="pinErrorMsg" class="pin-error hidden">PIN មិនត្រឹមត្រូវទេ!</p>
+      </div>
+
+      <div id="adminWorkspace" class="hidden">
+        <div class="admin-toolbar">
+          <button id="lockAdminBtn" class="mini-btn" type="button">🔒 ចាក់សោវិញ</button>
+          <button id="exportDataBtn" class="mini-btn" type="button">⬇ Export JSON</button>
+          <label class="mini-btn upload-json-btn">
+            ⬆ Import JSON
+            <input type="file" id="importJsonFile" accept="application/json" hidden />
+          </label>
+        </div>
+
+        <form id="addAccountForm" class="admin-form">
+          <input type="text" id="accTitle" placeholder="ឈ្មោះអាខោន (ឧ. Account Roblox #3)" required />
+          <input type="number" id="accPrice" placeholder="តម្លៃ ($)" min="1" step="0.5" required />
+          <label class="file-upload-box">
+            <span>ជ្រើសរើសរូបភាពពីក្នុងម៉ាស៊ីន/ទូរស័ព្ទ៖</span>
+            <input type="file" id="accImgFile" accept="image/*" />
+          </label>
+          <input type="url" id="accImg" placeholder="ឬដាក់ Direct Image URL (Optional)" />
+          <textarea id="accDesc" rows="3" placeholder="ព័ត៌មានលម្អិតអំពីអាខោន..." required></textarea>
+          <button type="submit" class="btn-primary">បន្ថែមអាខោនថ្មី</button>
+        </form>
+
+        <div id="adminList" class="admin-list"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
